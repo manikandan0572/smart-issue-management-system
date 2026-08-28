@@ -1,10 +1,8 @@
 # Smart Issue Routing System
 
 A production-ready intelligent maintenance issue routing system for Walmart stores, featuring AI-powered classification, smart technician assignment, and real-time SLA monitoring.
-
-## Demo Video Link
-
-https://www.youtube.com/watch?v=CgEPBP2ZdaI
+demo link 
+smart-issue-management-system-n1t9.vercel.app
 
 ## Features
 
